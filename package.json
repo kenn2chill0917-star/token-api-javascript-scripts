@@ -12,7 +12,7 @@
   "type": "module",
   "dependencies": {
     "@alch/alchemy-web3": "^1.4.7",
-    "axios": "^0.34.0",
+    "axios": "^0.36.0",
     "node-fetch": "^3.2.10"
   }
 }
